@@ -1,0 +1,6 @@
+# Ignorar compilados
+/out
+*.class
+.idea/
+*.iml
+.vscode/
